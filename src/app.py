@@ -27,7 +27,7 @@ template = """
 <html>
 <head><title>To-Do List CI/CD</title></head>
 <body>
-    <h1>Lista de Tarefas - Versao 1.0</h1>
+    <h1>Lista de Tarefas - Versao 2.0</h1>
     <ul>
       {% for todo in todos %}
         <li>{{ todo[1] }}</li>
